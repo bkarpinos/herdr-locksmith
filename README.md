@@ -17,7 +17,7 @@ The palette includes executable workspace, tab, and pane actions; commands from 
 ## Requirements
 
 - Herdr 0.7.5 or newer
-- Bun 1.3 or newer when building locally
+- Go 1.24 or newer when building locally
 - Linux or macOS
 
 ## Local installation
@@ -25,13 +25,12 @@ The palette includes executable workspace, tab, and pane actions; commands from 
 Build and link the working tree:
 
 ```sh
-bun install
-bun test
-bun run build
+go test ./...
+go build -o bin/herdr-locksmith .
 herdr plugin link .
 ```
 
-The UI uses `@opentui/core` with TypeScript and compiles to one standalone Bun executable. `herdr plugin link` does not run the manifest build command, so rebuild the binary after local code changes. After changing `herdr-plugin.toml`, unlink and link again so Herdr reloads the manifest.
+The UI uses Bubble Tea, Bubbles, and Lip Gloss and compiles to one standalone Go executable. `herdr plugin link` does not run the manifest build command, so rebuild the binary after local code changes. After changing `herdr-plugin.toml`, unlink and link again so Herdr reloads the manifest.
 
 Confirm that Herdr registered the action:
 

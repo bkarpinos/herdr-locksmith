@@ -6,7 +6,7 @@ description = "Search and run Herdr commands and keybindings from a popup palett
 platforms = ["linux", "macos"]
 
 [[build]]
-command = ["bun", "run", "build"]
+command = ["go", "build", "-o", "bin/herdr-locksmith", "."]
 
 [[actions]]
 id = "open"
