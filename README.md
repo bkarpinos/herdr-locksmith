@@ -6,6 +6,9 @@
 
 Herdr Locksmith is a small command palette for Herdr. Open it, type part of an action or keybinding, and press Enter to run it.
 
+<img width="800" height="496" alt="herdr-locksmith-recording" src="https://github.com/user-attachments/assets/1b3aee3d-c0e2-4039-8f0a-018eca7a019d" />
+
+
 Typing `rename`, for example, shows:
 
 - Rename workspace
